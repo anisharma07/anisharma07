@@ -1,50 +1,34 @@
-# GitHub Action for generating a contribution graph with a snake eating your contributions.
+# Draws the contribution graph as a snake in the profile's colours (LED green dots, amber snake)
+# and keeps the two pictures on the `output` branch, where the README reads them.
 name: Generate Snake
 
-# Controls when the action will run.
 on:
   schedule:
-    # every 12 hours
-    - cron: "0 */12 * * *"
-
-  # This command allows us to run the Action automatically from the Actions tab.
+    - cron: "0 */12 * * *" # every 12 hours
   workflow_dispatch:
-
-  # Also run on every push on the master branch
   push:
     branches:
       - main
 
-# The sequence of runs in this workflow:
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Setup Node.js 20
-        uses: actions/setup-node@v3
-        with:
-          node-version: "20"
-
-      - name: Clone repo
-        uses: actions/checkout@v3
-
-      - name: Generate the snake files in './dist/'
-        uses: Platane/snk@v3
-        id: snake-gif
+      - name: Draw the snakes
+        uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-            dist/github-contribution-grid-snake.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9
+            dist/snake-dark.svg?palette=github-dark&color_snake=#FF9F43&color_dots=#161B22,#0B3D2A,#11704A,#22B573,#3DFFA2
+            dist/snake-light.svg?palette=github-light&color_snake=#FF8A1F&color_dots=#EBEDF0,#B6F2D3,#5FDDA0,#1FAE6B,#0B7A4B
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Show build status
-        run: git status
-
-      - name: Push new files to the output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+      - name: Push them to the output branch
+        uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
