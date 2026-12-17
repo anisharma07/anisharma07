@@ -1,6 +1,6 @@
 <!-- The pictures in assets/ are generated (text drawn as outlines, app icons embedded): rebuild them, don't hand-edit. -->
 
-<a href="https://openvibes.github.io/server-project/"><img src="assets/hero.svg" width="100%" alt="Anirudh Sharma. I build apps that run on a laptop under my desk. 20 open-source apps in 5 weeks, 1 laptop, 0 cloud bills. The icons of all twenty apps orbit the name."></a>
+<a href="https://openvibes.github.io/server-project/"><img src="assets/hero.svg" width="100%" alt="Anirudh Sharma. Software engineer and AI orchestrator, currently building OpenVibes: a home server of twenty apps, made with a fleet of AI agents. 20 open-source apps in 5 weeks, 1 laptop, 0 cloud bills. The icons of all twenty apps orbit the name."></a>
 
 <img src="assets/stack.svg" width="100%" alt="Built with: Python, FastAPI, SQLite, PostgreSQL + pgvector, Docker Compose, Ollama, faster-whisper, CLIP, FFmpeg + HLS, WebRTC, CUPS, Tailscale, Kotlin, Jetpack Compose, SwiftUI, Flutter, Electron, React, ES modules, MCP, Remotion, Blender, Playwright, tmux.">
 
