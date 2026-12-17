@@ -36,6 +36,8 @@
   <img src="https://raw.githubusercontent.com/anisharma07/anisharma07/output/snake-light.svg" width="100%" alt="A snake eating my GitHub contribution graph">
 </picture>
 
+<p align="center"><img src="https://komarev.com/ghpvc/?username=anisharma07&label=PROFILE+VIEWS&color=11704A&style=for-the-badge" alt="Profile views"></p>
+
 <img src="assets/outro.svg" width="100%" alt="Next app: probably tomorrow. Everything above is MIT licensed.">
 
 <p align="center">
