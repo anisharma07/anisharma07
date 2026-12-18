@@ -19,7 +19,7 @@
 <a href="https://github.com/OpenVibes/icon-gallery"><img src="assets/apps/10-icon-gallery.svg" width="23.5%" alt="N°10 Icon Gallery: Hang what you love."></a>
 <a href="https://github.com/OpenVibes/reelwell"><img src="assets/apps/11-reelwell.svg" width="23.5%" alt="N°11 Reelwell: Every cut, one room."></a>
 <a href="https://github.com/OpenVibes/webyard"><img src="assets/apps/12-webyard.svg" width="23.5%" alt="N°12 WebYard: Every web app on your server, one glance away."></a>
-<a href="https://github.com/OpenVibes/smartmail"><img src="assets/apps/13-smartmail.svg" width="23.5%" alt="N°13 Smart Mail: The inbox your agents write to."></a>
+<a href="https://github.com/OpenVibes/pingmail"><img src="assets/apps/13-smartmail.svg" width="23.5%" alt="N°13 Ping Mail: The inbox your agents write to."></a>
 <a href="https://github.com/OpenVibes/smartshop"><img src="assets/apps/14-smartshop.svg" width="23.5%" alt="N°14 SmartShop: Every store on one card."></a>
 <a href="https://github.com/OpenVibes/daytrail"><img src="assets/apps/15-daytrail.svg" width="23.5%" alt="N°15 Daytrail: Every day leaves a trail."></a>
 <a href="https://github.com/OpenVibes/hookmill"><img src="assets/apps/16-hookmill.svg" width="23.5%" alt="N°16 Hookmill: Your progress, milled into posts."></a>
@@ -50,4 +50,4 @@
 <a href="https://codeforces.com/profile/i_am_ani"><img src="assets/links/codeforces.svg" width="23.5%" alt="Codeforces: i_am_ani"></a>
 </p>
 
-<p align="center"><sub>WisprRam, Chess AI, Paperloft, Printify, Hostdeck, Surflex, Idlebeat, Pingset, AppYard, Icon Gallery, Reelwell, WebYard, Smart Mail, SmartShop, Daytrail, Hookmill, Smart Lab, Deskgeist, Texloft, Refgrove: all at <a href="https://github.com/OpenVibes">github.com/OpenVibes</a>.</sub></p>
+<p align="center"><sub>WisprRam, Chess AI, Paperloft, Printify, Hostdeck, Surflex, Idlebeat, Pingset, AppYard, Icon Gallery, Reelwell, WebYard, Ping Mail, SmartShop, Daytrail, Hookmill, Smart Lab, Deskgeist, Texloft, Refgrove: all at <a href="https://github.com/OpenVibes">github.com/OpenVibes</a>.</sub></p>
