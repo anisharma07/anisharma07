@@ -1,6 +1,6 @@
 <!-- The pictures in assets/ are generated (text drawn as outlines, app icons embedded): rebuild them, don't hand-edit. -->
 
-<a href="https://openvibes.github.io/server-project/"><img src="assets/hero.svg" width="100%" alt="Anirudh Sharma. Software engineer and AI orchestrator, currently building OpenVibes: a home server of twenty apps, made with a fleet of AI agents. 20 open-source apps in 5 weeks, 1 laptop, 0 cloud bills. The icons of all twenty apps orbit the name."></a>
+<a href="https://servewell.site/"><img src="assets/hero.svg" width="100%" alt="Anirudh Sharma. Software engineer and AI orchestrator, currently building OpenVibes: a home server of twenty apps, made with a fleet of AI agents. 20 open-source apps in 5 weeks, 1 laptop, 0 cloud bills. The icons of all twenty apps orbit the name."></a>
 
 <img src="assets/stack.svg" width="100%" alt="Built with: Python, FastAPI, SQLite, PostgreSQL + pgvector, Docker Compose, Ollama, faster-whisper, CLIP, FFmpeg + HLS, WebRTC, CUPS, Tailscale, Kotlin, Jetpack Compose, SwiftUI, Flutter, Electron, React, ES modules, MCP, Remotion, Blender, Playwright, tmux.">
 
@@ -45,7 +45,7 @@
 <a href="https://x.com/SharmaAni236"><img src="assets/links/x.svg" width="23.5%" alt="X: @SharmaAni236"></a>
 <a href="mailto:anis42390@gmail.com"><img src="assets/links/email.svg" width="23.5%" alt="Email: say hello"></a>
 <a href="https://github.com/OpenVibes"><img src="assets/links/openvibes.svg" width="23.5%" alt="GitHub org: OpenVibes"></a>
-<a href="https://openvibes.github.io/server-project/"><img src="assets/links/server-project.svg" width="23.5%" alt="Showcase: Server Project"></a>
+<a href="https://servewell.site/"><img src="assets/links/server-project.svg" width="23.5%" alt="Showcase: Server Project"></a>
 <a href="https://leetcode.com/u/its_ani/"><img src="assets/links/leetcode.svg" width="23.5%" alt="LeetCode: its_ani"></a>
 <a href="https://codeforces.com/profile/i_am_ani"><img src="assets/links/codeforces.svg" width="23.5%" alt="Codeforces: i_am_ani"></a>
 </p>
